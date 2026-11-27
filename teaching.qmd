@@ -1,0 +1,9 @@
+---
+title: "Teaching"
+---
+
+## Current courses
+
+- **Simulazione Molecolare di Materiali** (A.A. 2026/27), with Giuseppe Milano — hands-on labs with Fortran, Python and GROMACS.
+
+*Add other courses, schools and thesis opportunities here.*

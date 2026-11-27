@@ -1,0 +1,41 @@
+---
+title: "Antonio De Nicola"
+toc: true
+---
+
+::: {.hero}
+![](images/avatar.svg){fig-alt="Portrait placeholder"}
+
+::: {.txt}
+<div class="subtitle-role">Assistant Professor (RTD) · Department of Chemical, Materials and Industrial Production Engineering (DICMAPI)<br>University of Naples Federico II, Naples, Italy</div>
+
+I work in computational biophysics and molecular simulation, linking molecular detail to the collective behavior of soft matter, polymers and lipid membranes. My research relies on coarse-grained and hybrid particle-field molecular dynamics (hPF-MD), free-energy methods, and high-performance computing.
+:::
+:::
+
+I am also Visiting Professor at the Department of Polymeric and Organic Materials Engineering, Yamagata University (Japan), and previously worked in the HPC division at CINECA.
+
+## Themes in my work
+
+::: {.card-grid}
+::: {.card}
+#### Hybrid particle-field MD
+Multiscale simulation of large systems with the hPF-MD approach and the OCCAM code.
+:::
+::: {.card}
+#### Polymers and soft matter
+Polymer melts, memory and entanglement, crystallization, and molecular organization.
+:::
+::: {.card}
+#### Lipid membranes
+Atomistic and coarse-grained models of lipid bilayers and their interactions.
+:::
+::: {.card}
+#### Nanoplastics and the environment
+Interaction of polyethylene nanoplastics with biological membranes, with free-energy (PMF) calculations.
+:::
+::: {.card}
+#### Computational methods
+Scientific computing, GROMACS, Fortran/Python workflows and HPC.
+:::
+:::

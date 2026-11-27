@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Antonio De Nicola"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: path.qmd
+        text: Scientific Path
+      - href: occam.qmd
+        text: OCCAM
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: contact.qmd
+        text: Contact
+    tools:
+      - icon: github
+        href: https://github.com/antdenicola
+  page-footer: "© 2026 Antonio De Nicola · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-title: "On this page"

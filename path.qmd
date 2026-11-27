@@ -1,0 +1,15 @@
+---
+title: "Scientific Path"
+---
+
+## Positions
+
+- **Researcher (RTD)**, DICMAPI, University of Naples Federico II
+- **Visiting Professor**, Department of Polymeric and Organic Materials Engineering, Yamagata University, Japan
+- **HPC specialist**, CINECA (previous experience)
+
+## Research interests
+
+Coarse-grained and hybrid particle-field molecular dynamics, lipid membrane systems, nanoplastics interactions, free-energy calculations, polymer physics.
+
+*Add education, awards, grants and collaborations here.*

@@ -1,0 +1,8 @@
+.hero { display:flex; gap:2rem; align-items:center; flex-wrap:wrap; margin-bottom:1.5rem; }
+.hero img { width:200px; height:200px; object-fit:cover; border-radius:50%; }
+.hero .txt { flex:1; min-width:260px; }
+.subtitle-role { font-size:1.1rem; opacity:.8; }
+.card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; margin:1rem 0 2rem; }
+.card-grid .card { border:1px solid rgba(128,128,128,.35); border-radius:10px; padding:1rem 1.1rem; }
+.card-grid .card h4 { margin-top:0; font-size:1.05rem; }
+.card-grid .card p { margin-bottom:0; font-size:.93rem; }
