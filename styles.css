@@ -6,3 +6,6 @@
 .card-grid .card { border:1px solid rgba(128,128,128,.35); border-radius:10px; padding:1rem 1.1rem; }
 .card-grid .card h4 { margin-top:0; font-size:1.05rem; }
 .card-grid .card p { margin-bottom:0; font-size:.93rem; }
+.hero img { object-position:center 25%; }
+.hero .btn { margin:.25rem .35rem .25rem 0; }
+.contact-form { max-width:560px; }

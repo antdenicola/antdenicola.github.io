@@ -4,38 +4,54 @@ toc: true
 ---
 
 ::: {.hero}
-![](images/avatar.svg){fig-alt="Portrait placeholder"}
+![](images/profile.jpg){fig-alt="Portrait of Antonio De Nicola"}
 
 ::: {.txt}
 <div class="subtitle-role">Assistant Professor (RTD) · Department of Chemical, Materials and Industrial Production Engineering (DICMAPI)<br>University of Naples Federico II, Naples, Italy</div>
 
-I work in computational biophysics and molecular simulation, linking molecular detail to the collective behavior of soft matter, polymers and lipid membranes. My research relies on coarse-grained and hybrid particle-field molecular dynamics (hPF-MD), free-energy methods, and high-performance computing.
+I am a computational chemist working on molecular simulation of soft matter. My research develops and applies **hybrid particle-field molecular dynamics (hPF-MD)** and multiscale models to connect the chemical detail of molecules with the large-scale organization of polymers, biomembranes and nanostructured materials.
+
+[<i class="bi bi-person-vcard"></i> ORCID](https://orcid.org/0000-0002-9581-6226){.btn .btn-outline-primary .btn-sm}
+[<i class="bi bi-mortarboard"></i> Google Scholar](https://scholar.google.com/citations?user=HOFd-QwAAAAJ){.btn .btn-outline-primary .btn-sm}
+[<i class="bi bi-github"></i> GitHub](https://github.com/antdenicola){.btn .btn-outline-primary .btn-sm}
 :::
 :::
 
-I am also Visiting Professor at the Department of Polymeric and Organic Materials Engineering, Yamagata University (Japan), and previously worked in the HPC division at CINECA.
+## About me
 
-## Themes in my work
+I studied Chemistry at the University of Salerno, where I also obtained my Ph.D. in Chemistry and Biology (2014). My work has always been at the boundary between method development and applications: from my first papers on hybrid particle-field coarse-grained models of phospholipids (2011) to recent studies on polymer melt memory, nanoplastics and bacterial membranes.
+
+After postdoctoral work in Salerno (2015–2018), I moved to Japan, first as Research Associate (2018–2019) and then as Assistant Professor (2019–2021) at the Department of Organic Materials Science, **Yamagata University**, where I later returned as Visiting Lecturer (2023–2025) and where I am currently Visiting Professor at the Graduate School of Organic Materials Science. Back in Italy, I was a postdoctoral researcher at the University of Salerno and at the **Scuola Superiore Meridionale** (2021–2023), and then joined the HPC department of **CINECA** (2024 – May 2026), working on scientific computing on large-scale supercomputers. Since 2026 I am Assistant Professor at DICMAPI, University of Naples Federico II.
+
+### Developing OCCAM
+
+I have contributed, and continue to contribute, to the development of [**OCCAM**](https://sites.google.com/view/occammd/home), a molecular dynamics code implementing the hPF-MD scheme for very large soft-matter systems on HPC architectures. My contributions range from the MPI parallelization and benchmarking of the code, to the constant-pressure formulation of hPF-MD, to electrostatics for charged amphiphiles, and to the development of hPF models for lipids, surfactants, polymers and polymer–filler interfaces (see also [Blade Models](https://sites.google.com/view/blademodels)). A review of the method is given in *Hybrid Particle-Field Molecular Dynamics: A Primer* (Comprehensive Computational Chemistry, 2024).
+
+## Research themes
 
 ::: {.card-grid}
 ::: {.card}
-#### Hybrid particle-field MD
-Multiscale simulation of large systems with the hPF-MD approach and the OCCAM code.
+#### Hybrid particle-field methods
+hPF-MD theory and algorithms (constant pressure, electrostatics, parallelization) and their implementation in OCCAM.
 :::
 ::: {.card}
-#### Polymers and soft matter
-Polymer melts, memory and entanglement, crystallization, and molecular organization.
+#### Polymer physics
+Well-relaxed all-atom models of polymer melts, melt memory and crystallization, grafting-to reactions, polymer brushes and nanocomposites.
 :::
 ::: {.card}
-#### Lipid membranes
-Atomistic and coarse-grained models of lipid bilayers and their interactions.
+#### Biomembranes and surfactants
+Phospholipids, Lipid A and bacterial outer membranes, Triton X-100 and Pluronics, and how nanoparticles and drug carriers interact with membranes.
 :::
 ::: {.card}
-#### Nanoplastics and the environment
-Interaction of polyethylene nanoplastics with biological membranes, with free-energy (PMF) calculations.
+#### Nanoplastics
+Molecular models of semi-crystalline polyethylene nanoplastics and their interaction with biological environments.
 :::
 ::: {.card}
-#### Computational methods
-Scientific computing, GROMACS, Fortran/Python workflows and HPC.
+#### Transport in polymers
+Sorption and diffusion of water, CO₂ and methanol in glassy polymers such as poly(ether imide), combining simulations with experiments.
+:::
+::: {.card}
+#### Organic and functional materials
+Molecular semiconductors, liquid crystals, mesoporous organosilica and triacylglycerol systems.
 :::
 :::

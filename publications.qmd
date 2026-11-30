@@ -1,10 +1,115 @@
 ---
 title: "Publications"
+toc: true
+toc-depth: 2
 ---
 
-The complete list of publications is available on:
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--9581--6226-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-9581-6226)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=HOFd-QwAAAAJ)
 
-- [Google Scholar](https://scholar.google.com/)
-- [ORCID](https://orcid.org/)
+List of journal articles and book chapters as recorded on my ORCID profile, from most recent. For citation metrics see Google Scholar.
 
-*Replace these links with your profiles, or paste a curated list of selected papers below.*
+<!-- generated from ORCID + Crossref: 55 items -->
+
+## 2026
+
+- **A. De Nicola**, A. J. Müller, D. Cavallo, G. Milano. How Polymer Chains Remember Their Crystalline Past: Simulations Uncover the Molecular Origin of Melt Memory. *Journal of the American Chemical Society* **148**, 36262-36271 (2026). [doi:10.1021/jacs.6c13790](https://doi.org/10.1021/jacs.6c13790)
+- A. Baldanza, C. Brondi, G. Mensitieri, P. Musto, M. Pannico, A. Correa, **A. De Nicola**, G. Milano, G. Scherillo. Methanol Sorption in Poly(ether imide): Molecular Insights from a Multiscale Study Combining Experiments, Theory, and Simulations. *Macromolecules* **59**, 1833-1846 (2026). [doi:10.1021/acs.macromol.5c02263](https://doi.org/10.1021/acs.macromol.5c02263)
+
+## 2025
+
+- E. Pulatsu, **A. De Nicola**, D. Pink, N. Green, C. Adams, D. Rousseau, A. Marangoni, G. Mazzanti. Effect of alkyl chain length on the clustering of molten triacylglycerols. *Journal of Molecular Liquids* **423**, 126993 (2025). [doi:10.1016/j.molliq.2025.126993](https://doi.org/10.1016/j.molliq.2025.126993)
+- E. Venezia, A. Correa, R. Esposito, G. Munaò, **A. De Nicola**, G. Milano. Molecular Models of Nanoplastics from Semi-Crystalline Polyethylene. *Macromolecules* **58**, 3119-3134 (2025). [doi:10.1021/acs.macromol.4c03240](https://doi.org/10.1021/acs.macromol.4c03240)
+- G. Munaò, C. Brondi, A. Baldanza, **A. De Nicola**, R. Chiarcos, M. Laus, M. Perego, G. Scherillo, G. Mensitieri, G. Milano. Multiscale molecular simulations of grafted materials. *Polymer* **325**, 128269 (2025). [doi:10.1016/j.polymer.2025.128269](https://doi.org/10.1016/j.polymer.2025.128269)
+
+## 2024
+
+- R. Suzuki, **A. De Nicola**, J. Kido, H. Matsui, G. Milano. Dual Electric‐Double‐Layer Model for Work Function Reduction by Polyethyleneimine Coated on Zinc Oxide: All‐Atom Molecular Dynamics Simulations. *Advanced Theory and Simulations* **8**, 2400708 (2024). [doi:10.1002/adts.202400708](https://doi.org/10.1002/adts.202400708)
+- G. Mazzanti, **A. De Nicola**, D. Pink, A. Pizzirusso, P. Fuhrmann, N. L. Green, R. Liu, C. Adams, G. Milano, D. Rousseau, A. G. Marangoni. On the clustering of triacylglycerols in the molten state. *Physics of Fluids* **36**, 023328 (2024). [doi:10.1063/5.0194144](https://doi.org/10.1063/5.0194144)
+- T. Suzuki, **A. De Nicola**, S. Inoue, T. Okada, T. Hasegawa, G. Milano, H. Matsui. Flip-flop dynamics in smectic liquid-crystal organic semiconductors revealed by molecular dynamics simulations. *Chemical Communications* **60**, 2192-2195 (2024). [doi:10.1039/d3cc05222b](https://doi.org/10.1039/d3cc05222b)
+- M. Mercogliano, S. De Chiara, **A. De Nicola**, J. Cardellini, C. Montis, M. M. Yakimov, V. La Cono, F. Crisafi, A. Silipo, D. Berti, G. Milano, A. Molinaro, F. Di Lorenzo. Bucking the trend: understanding lipopolysaccharide structure and outer membrane dynamics in cold-adapted Pseudomonas isolated from Enigma Lake, Antarctica. *Chemical Science* **15**, 17852-17861 (2024). [doi:10.1039/d4sc05116e](https://doi.org/10.1039/d4sc05116e)
+- G. Milano, G. A. Sevink, Z. Y. Lu, Y. Zhao, **A. De Nicola**, G. Munaò, T. Kawakatsu. Hybrid Particle-Field Molecular Dynamics: A Primer. *Comprehensive Computational Chemistry*, 636-659 (2024) (book chapter). [doi:10.1016/b978-0-12-821978-2.00109-4](https://doi.org/10.1016/b978-0-12-821978-2.00109-4)
+
+## 2023
+
+- **A. De Nicola**, C. Montis, G. Donati, A. Molinaro, A. Silipo, A. Balestri, D. Berti, F. Di Lorenzo, Y. L. Zhu, G. Milano. Bacterial lipids drive compartmentalization on the nanoscale. *Nanoscale* **15**, 8988-8995 (2023). [doi:10.1039/D3NR00559C](https://doi.org/10.1039/D3NR00559C)
+- D. E. S. Santos, **A. De Nicola**, V. F. dos Santos, G. Milano, T. A. Soares. Exploring the Molecular Dynamics of a Lipid-A Vesicle at the Atom Level: Morphology and Permeation Mechanism. *The Journal of Physical Chemistry B* **127**, 6694-6702 (2023). [doi:10.1021/acs.jpcb.3c02848](https://doi.org/10.1021/acs.jpcb.3c02848)
+- S. Caputo, V. Hristov, G. Munaò, H. Herbst, A. Pizzirusso, G. Donati, **A. De Nicola**, A. R. Albunia, G. Milano. Effect of Bidispersity on Polymer-Bound Layers of Carbon Black Primary Particles: Combining Large-Scale Simulations and Experiments. *Macromolecules* **56**, 10119-10131 (2023). [doi:10.1021/acs.macromol.3c01817](https://doi.org/10.1021/acs.macromol.3c01817)
+
+## 2022
+
+- R. Chiarcos, D. Antonioli, V. Gianotti, M. Laus, G. Munaò, G. Milano, **A. De Nicola**, M. Perego. Short vs. long chains competition during “ grafting to ” process from melt. *Polymer Chemistry* **13**, 3904-3914 (2022). [doi:10.1039/D2PY00364C](https://doi.org/10.1039/D2PY00364C)
+- **A. De Nicola**, V. Touloupidis, V. Kanellopoulos, A. R. Albunia, G. Milano. A combined experimental and molecular simulation study on stress generation phenomena during the Ziegler–Natta polyethylene catalyst fragmentation process. *Nanoscale Advances* **4**, 5178-5188 (2022). [doi:10.1039/D2NA00406B](https://doi.org/10.1039/D2NA00406B)
+- **A. De Nicola**, A. Correa, S. Bracco, J. Perego, P. Sozzani, A. Comotti, G. Milano. Collective dynamics of molecular rotors in periodic mesoporous organosilica: a combined solid-state 2 H-NMR and molecular dynamics simulation study. *Physical Chemistry Chemical Physics* **24**, 666-673 (2022). [doi:10.1039/D1CP05013C](https://doi.org/10.1039/D1CP05013C)
+- G. Scherillo, G. Mensitieri, A. Baldanza, V. Loianno, P. Musto, M. Pannico, A. Correa, **A. De Nicola**, G. Milano. Weak Interactions between Poly(ether imide) and Carbon Dioxide: A Multiscale Investigation Combining Experiments, Theory, and Simulations. *Macromolecules* **55**, 10773-10787 (2022). [doi:10.1021/acs.macromol.2c01382](https://doi.org/10.1021/acs.macromol.2c01382)
+
+## 2021
+
+- S. Caputo, V. Hristov, **A. De Nicola**, H. Herbst, A. Pizzirusso, G. Donati, G. Munaò, A. R. Albunia, G. Milano. Efficient Hybrid Particle-Field Coarse-Grained Model of Polymer Filler Interactions: Multiscale Hierarchical Structure of Carbon Black Particles in Contact with Polyethylene. *Journal of Chemical Theory and Computation* **17**, 1755-1770 (2021). [doi:10.1021/acs.jctc.0c01095](https://doi.org/10.1021/acs.jctc.0c01095)
+- A. Correa, **A. De Nicola**, G. Scherillo, V. Loianno, D. Mallamace, F. Mallamace, H. Ito, P. Musto, G. Mensitieri. A Molecular Interpretation of the Dynamics of Diffusive Mass Transport of Water within a Glassy Polyetherimide. *International Journal of Molecular Sciences* **22**, 2908 (2021). [doi:10.3390/ijms22062908](https://doi.org/10.3390/ijms22062908)
+- W. Murakami, **A. De Nicola**, Y. Oya, J. I. Takimoto, M. Celino, T. Kawakatsu, G. Milano. Theoretical and Computational Study of the Sphere-to-Rod Transition of Triton X-100 Micellar Nanoscale Aggregates in Aqueous Solution: Implications for Membrane Protein Purification and Membrane Solubilization. *ACS Applied Nano Materials* **4**, 4552-4561 (2021). [doi:10.1021/acsanm.1c00171](https://doi.org/10.1021/acsanm.1c00171)
+- **A. De Nicola**, A. Correa, A. Giunchi, L. Muccioli, G. D'Avino, J. Kido, G. Milano. Bidimensional H‐Bond Network Promotes Structural Order and Electron Transport in BPyMPMs Molecular Semiconductor. *Advanced Theory and Simulations* **4**, 2000302 (2021). [doi:10.1002/adts.202000302](https://doi.org/10.1002/adts.202000302)
+- D. Antonioli, R. Chiarcos, V. Gianotti, M. Terragno, M. Laus, G. Munaò, G. Milano, **A. De Nicola**, M. Perego. Inside the brush: partition by molecular weight in grafting to reactions from melt. *Polymer Chemistry* **12**, 6538-6547 (2021). [doi:10.1039/d1py01303c](https://doi.org/10.1039/d1py01303c)
+- **A. De Nicola**, T. A. Soares, D. E. Santos, S. L. Bore, G. A. Sevink, M. Cascella, G. Milano. Aggregation of Lipid A Variants: A Hybrid Particle-Field Model. *Biochimica et Biophysica Acta (BBA) - General Subjects* **1865**, 129570 (2021). [doi:10.1016/J.BBAGEN.2020.129570](https://doi.org/10.1016/J.BBAGEN.2020.129570)
+
+## 2020
+
+- M. Laus, R. Chiarcos, V. Gianotti, D. Antonioli, K. Sparnacci, G. Munaò, G. Milano, **A. De Nicola**, M. Perego. Evidence of Mechanochemical Control in “Grafting to” Reactions of Hydroxy-Terminated Statistical Copolymers. *Macromolecules* **54**, 499-508 (2020). [doi:10.1021/acs.macromol.0c02142](https://doi.org/10.1021/acs.macromol.0c02142)
+- S. L. Bore, H. B. Kolli, **A. De Nicola**, M. Byshkin, T. Kawakatsu, G. Milano, M. Cascella. Hybrid particle-field molecular dynamics under constant pressure. *The Journal of Chemical Physics* **152**, 184908 (2020). [doi:10.1063/5.0007445](https://doi.org/10.1063/5.0007445)
+- G. Donati, **A. De Nicola**, G. Munaò, M. Byshkin, L. Vertuccio, L. Guadagno, R. Le Goff, G. Milano. Simulation of self-heating process on the nanoscale: a multiscale approach for molecular models of nanocomposite materials. *Nanoscale Advances* **2**, 3164-3180 (2020). [doi:10.1039/D0NA00238K](https://doi.org/10.1039/D0NA00238K)
+- Z. Wu, A. Kalogirou, **A. De Nicola**, G. Milano, F. Müller‐Plathe. Atomistic hybridparticle‐fieldmolecular dynamics combined withslip‐springs: Restoring entangled dynamics to simulations of polymer melts. *Journal of Computational Chemistry* **42**, 6-18 (2020). [doi:10.1002/jcc.26428](https://doi.org/10.1002/jcc.26428)
+- K. Sparnacci, R. Chiarcos, V. Gianotti, M. Laus, T. J. Giammaria, M. Perego, G. Munaò, G. Milano, **A. De Nicola**, M. Haese, L. P. Kreuzer, T. Widmann, P. Müller-Buschbaum. Effect of Trapped Solvent on the Interface between PS-b-PMMA Thin Films and P(S-r-MMA) Brush Layers. *ACS Applied Materials & Interfaces* **12**, 7777-7787 (2020). [doi:10.1021/acsami.9b20801](https://doi.org/10.1021/acsami.9b20801)
+- **A. De Nicola**, G. Munaò, N. Grizzuti, F. Auriemma, C. De Rosa, A. Sevink, G. Milano. Generation of well relaxed all atom models of stereoregular polymers: a validation of hybrid particle-field molecular dynamics for polypropylene melts of different tacticities. *Soft Materials* **18**, 228-241 (2020). [doi:10.1080/1539445X.2020.1716801](https://doi.org/10.1080/1539445X.2020.1716801)
+
+## 2019
+
+- Y. Zhao, S. M. Ma, B. Li, **A. De Nicola**, N. S. Yu, B. Dong. Micellization of Pluronic P123 in Water/Ethanol/Turpentine Oil Mixed Solvents: Hybrid Particle–Field Molecular Dynamic Simulation. *Polymers* **11**, 1806 (2019). [doi:10.3390/polym11111806](https://doi.org/10.3390/polym11111806)
+- G. Munaò, **A. De Nicola**, F. Müller-Plathe, T. Kawakatsu, A. Kalogirou, G. Milano. Influence of Polymer Bidispersity on the Effective Particle–Particle Interactions in Polymer Nanocomposites. *Macromolecules* **52**, 8826-8839 (2019). [doi:10.1021/acs.macromol.9b01367](https://doi.org/10.1021/acs.macromol.9b01367)
+- A. David, **A. De Nicola**, U. Tartaglino, G. Milano, G. Raos. Viscoelasticity of Short Polymer Liquids from Atomistic Simulations. *Journal of The Electrochemical Society* **166**, B3246-B3256 (2019). [doi:10.1149/2.0371909jes](https://doi.org/10.1149/2.0371909jes)
+- T. Yamanaka, **A. De Nicola**, G. Munaò, T. A. Soares, G. Milano. Effect of the ligand’s bulkiness on the shape of functionalized gold nanoparticles in aqueous solutions: A molecular dynamics study. *Chemical Physics Letters* **731**, 136576 (2019). [doi:10.1016/j.cplett.2019.07.004](https://doi.org/10.1016/j.cplett.2019.07.004)
+- S. Caputo, **A. De Nicola**, G. Donati, A. David, G. Raos, G. Milano. All-Atom Model of Atactic 2-Vinyl Pyridine Polymer: Structural Properties Investigation by Molecular Dynamics Simulations. *Journal of The Electrochemical Society* **166**, B3309-B3315 (2019). [doi:10.1149/2.0471909jes](https://doi.org/10.1149/2.0471909jes)
+
+## 2018
+
+- T. Pfeiffer, **A. De Nicola**, C. Montis, F. Carlà, N. F. A. van der Vegt, D. Berti, G. Milano. Nanoparticles at Biomimetic Interfaces: Combined Experimental and Simulation Study on Charged Gold Nanoparticles/Lipid Bilayer Interfaces. *The Journal of Physical Chemistry Letters* **10**, 129-137 (2018). [doi:10.1021/acs.jpclett.8b03399](https://doi.org/10.1021/acs.jpclett.8b03399)
+- **A. De Nicola**, A. Correa, A. Comotti, P. Sozzani, G. Milano. Atomistic Model of Realistic Crystalline Mesoporous Organosilica Materials Including Nanochannels. *The Journal of Physical Chemistry C* **122**, 17825-17835 (2018). [doi:10.1021/acs.jpcc.8b04645](https://doi.org/10.1021/acs.jpcc.8b04645)
+- G. Munaò, A. Pizzirusso, A. Kalogirou, **A. De Nicola**, T. Kawakatsu, F. Müller-Plathe, G. Milano. Molecular structure and multi-body potential of mean force in silica-polystyrene nanocomposites. *Nanoscale* **10**, 21656-21670 (2018). [doi:10.1039/C8NR05135F](https://doi.org/10.1039/C8NR05135F)
+- H. B. Kolli, **A. De Nicola**, S. L. Bore, K. Schäfer, G. Diezemann, J. Gauss, T. Kawakatsu, Z. Y. Lu, Y. L. Zhu, G. Milano, M. Cascella. Hybrid Particle-Field Molecular Dynamics Simulations of Charged Amphiphiles in an Aqueous Environment. *Journal of Chemical Theory and Computation* **14**, 4928-4937 (2018). [doi:10.1021/acs.jctc.8b00466](https://doi.org/10.1021/acs.jctc.8b00466)
+
+## 2017
+
+- **A. De Nicola**, A. Correa, G. Milano, P. La Manna, P. Musto, G. Mensitieri, G. Scherillo. Local Structure and Dynamics of Water Absorbed in Poly(ether imide): A Hydrogen Bonding Anatomy. *The Journal of Physical Chemistry B* **121**, 3162-3176 (2017). [doi:10.1021/acs.jpcb.7b00992](https://doi.org/10.1021/acs.jpcb.7b00992)
+- A. Pizzirusso, **A. De Nicola**, G. J. A. Sevink, A. Correa, M. Cascella, T. Kawakatsu, M. Rocco, Y. Zhao, M. Celino, G. Milano. Biomembrane solubilization mechanism by Triton X-100: a computational study of the three stage model. *Physical Chemistry Chemical Physics* **19**, 29780-29794 (2017). [doi:10.1039/C7CP03871B](https://doi.org/10.1039/C7CP03871B)
+
+## 2016
+
+- **A. De Nicola**, T. Kawakatsu, F. Müller-Plathe, G. Milano. Fast relaxation of coarse-grained models of polymer interphases by hybrid particle-field molecular dynamics: Polystyrene-silica nanocomposites as an example. *The European Physical Journal Special Topics* **225**, 1817-1841 (2016). [doi:10.1140/epjst/e2016-60127-0](https://doi.org/10.1140/epjst/e2016-60127-0)
+- A. Pizzirusso, **A. De Nicola**, G. Milano. MARTINI Coarse-Grained Model of Triton TX-100 in Pure DPPC Monolayer and Bilayer Interfaces. *The Journal of Physical Chemistry B* **120**, 3821-3832 (2016). [doi:10.1021/acs.jpcb.6b00646](https://doi.org/10.1021/acs.jpcb.6b00646)
+- Y. Zhao, M. Byshkin, Y. Cong, T. Kawakatsu, L. Guadagno, **A. De Nicola**, N. Yu, G. Milano, B. Dong. Self-assembly of carbon nanotubes in polymer melts: simulation of structural and electrical behaviour by hybrid particle-field molecular dynamics. *Nanoscale* **8**, 15538-15552 (2016). [doi:10.1039/c6nr03304k](https://doi.org/10.1039/c6nr03304k)
+
+## 2015
+
+- **A. De Nicola**, R. Avolio, F. Della Monica, G. Gentile, M. Cocca, C. Capacchione, M. E. Errico, G. Milano. Rational design of nanoparticle/monomer interfaces: a combined computational and experimental study of in situ polymerization of silica based nanocomposites. *RSC Advances* **5**, 71336-71340 (2015). [doi:10.1039/c5ra13154e](https://doi.org/10.1039/c5ra13154e)
+- A. Pizzirusso, A. Brasiello, **A. De Nicola**, A. G. Marangoni, G. Milano. Coarse-grained modelling of triglyceride crystallisation: a molecular insight into tripalmitin tristearin binary mixtures by molecular dynamics simulations. *Journal of Physics D: Applied Physics* **48**, 494004 (2015). [doi:10.1088/0022-3727/48/49/494004](https://doi.org/10.1088/0022-3727/48/49/494004)
+- **A. De Nicola**, T. Kawakatsu, C. Rosano, M. Celino, M. Rocco, G. Milano. Self-Assembly of Triton X-100 in Water Solutions: A Multiscale Simulation Study Linking Mesoscale to Atomistic Models. *Journal of Chemical Theory and Computation* **11**, 4959-4971 (2015). [doi:10.1021/acs.jctc.5b00485](https://doi.org/10.1021/acs.jctc.5b00485)
+
+## 2014
+
+- **A. De Nicola**, T. Kawakatsu, G. Milano. Generation of Well-Relaxed All-Atom Models of Large Molecular Weight Polymer Melts: A Hybrid Particle-Continuum Approach Based on Particle-Field Molecular Dynamics Simulations. *Journal of Chemical Theory and Computation* **10**, 5651-5667 (2014). [doi:10.1021/ct500492h](https://doi.org/10.1021/ct500492h)
+- **A. De Nicola**, S. Hezaveh, Y. Zhao, T. Kawakatsu, D. Roccatano, G. Milano. Micellar drug nanocarriers and biomembranes: how do they interact?. *Physical Chemistry Chemical Physics* **16**, 5093 (2014). [doi:10.1039/c3cp54242d](https://doi.org/10.1039/c3cp54242d)
+- E. Sarukhanyan, **A. De Nicola**, D. Roccatano, T. Kawakatsu, G. Milano. Spontaneous insertion of carbon nanotube bundles inside biomembranes: A hybrid particle-field coarse-grained molecular dynamics study. *Chemical Physics Letters* **595-596**, 156-166 (2014). [doi:10.1016/j.cplett.2014.01.057](https://doi.org/10.1016/j.cplett.2014.01.057)
+
+## 2013
+
+- **A. De Nicola**, T. Kawakatsu, G. Milano. A Hybrid Particle‐Field Coarse‐Grained Molecular Model for Pluronics Water Mixtures. *Macromolecular Chemistry and Physics* **214**, 1940-1950 (2013). [doi:10.1002/macp.201300214](https://doi.org/10.1002/macp.201300214)
+- G. Milano, T. Kawakatsu, **A. De Nicola**. A hybrid particle–field molecular dynamics approach: a route toward efficient coarse-grained models for biomembranes. *Physical Biology* **10**, 045007 (2013). [doi:10.1088/1478-3975/10/4/045007](https://doi.org/10.1088/1478-3975/10/4/045007)
+
+## 2012
+
+- S. Hezaveh, S. Samanta, **A. De Nicola**, G. Milano, D. Roccatano. Understanding the Interaction of Block Copolymers with DMPC Lipid Bilayer Using Coarse-Grained Molecular Dynamics Simulations. *The Journal of Physical Chemistry B* **116**, 14333-14345 (2012). [doi:10.1021/jp306565e](https://doi.org/10.1021/jp306565e)
+- Y. Zhao, **A. De Nicola**, T. Kawakatsu, G. Milano. Hybrid particle‐field molecular dynamics simulations: Parallelization and benchmarks. *Journal of Computational Chemistry* **33**, 868-880 (2012). [doi:10.1002/jcc.22883](https://doi.org/10.1002/jcc.22883)
+- **A. De Nicola**, Y. Zhao, T. Kawakatsu, D. Roccatano, G. Milano. Validation of a hybrid MD-SCF coarse-grained model for DPPC in non-lamellar phases. *Theoretical Chemistry Accounts* **131**, 1167 (2012). [doi:10.1007/s00214-012-1167-1](https://doi.org/10.1007/s00214-012-1167-1)
+
+## 2011
+
+- **A. De Nicola**, Y. Zhao, T. Kawakatsu, D. Roccatano, G. Milano. Hybrid Particle-Field Coarse-Grained Models for Biological Phospholipids. *Journal of Chemical Theory and Computation* **7**, 2947-2962 (2011). [doi:10.1021/ct200132n](https://doi.org/10.1021/ct200132n)

@@ -2,10 +2,35 @@
 title: "Contact"
 ---
 
-**Antonio De Nicola**  
-Dipartimento di Ingegneria Chimica, dei Materiali e della Produzione Industriale (DICMAPI)  
-Università degli Studi di Napoli Federico II  
+**Antonio De Nicola**
+Dipartimento di Ingegneria Chimica, dei Materiali e della Produzione Industriale (DICMAPI)
+Università degli Studi di Napoli Federico II
 Naples, Italy
 
-- GitHub: [antdenicola](https://github.com/antdenicola)
-- Email: *add your institutional address*
+- <i class="bi bi-envelope"></i> Email: [antonio.denicola@unina.it](mailto:antonio.denicola@unina.it)
+- <i class="bi bi-github"></i> GitHub: [antdenicola](https://github.com/antdenicola)
+- ORCID: [0000-0002-9581-6226](https://orcid.org/0000-0002-9581-6226)
+
+## Send me a message
+
+```{=html}
+<form class="contact-form" action="https://formsubmit.co/antonio.denicola@unina.it" method="POST">
+  <input type="hidden" name="_subject" value="New message from antdenicola.github.io">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="true">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <div class="mb-3">
+    <label for="cf-name" class="form-label">Name</label>
+    <input id="cf-name" type="text" name="name" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label for="cf-email" class="form-label">Email</label>
+    <input id="cf-email" type="email" name="email" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label for="cf-message" class="form-label">Message</label>
+    <textarea id="cf-message" name="message" rows="6" class="form-control" required></textarea>
+  </div>
+  <button type="submit" class="btn btn-primary">Send</button>
+</form>
+```

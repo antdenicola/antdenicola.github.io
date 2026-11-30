@@ -4,12 +4,25 @@ title: "Scientific Path"
 
 ## Positions
 
-- **Researcher (RTD)**, DICMAPI, University of Naples Federico II
-- **Visiting Professor**, Department of Polymeric and Organic Materials Engineering, Yamagata University, Japan
-- **HPC specialist**, CINECA (previous experience)
+| Period | Position | Institution |
+|---|---|---|
+| 2026 – present | Assistant Professor (RTD) | DICMAPI, University of Naples Federico II |
+| Current | Visiting Professor | Graduate School of Organic Materials Science, Yamagata University (Japan) |
+| 2024 – May 2026 | HPC specialist | HPC Department, CINECA |
+| 2023 – 2025 | Visiting Lecturer | Graduate School of Organic Materials Science, Yamagata University (Japan) |
+| 2021 – 2023 | Postdoctoral researcher | Scuola Superiore Meridionale, Naples |
+| 2021 | Postdoctoral researcher | Department of Chemistry and Biology "A. Zambelli", University of Salerno |
+| 2019 – 2021 | Assistant Professor | Department of Organic Materials Science, Yamagata University (Japan) |
+| 2018 – 2019 | Research Associate | Faculty of Engineering, Yamagata University (Japan) |
+| 2015 – 2018 | Postdoctoral researcher | Department of Chemistry and Biology, University of Salerno |
+
+## Education
+
+| Year | Degree | Institution |
+|---|---|---|
+| 2014 | Ph.D. in Chemistry and Biology | University of Salerno |
+| 2011 | Master's degree in Chemistry | University of Salerno |
 
 ## Research interests
 
-Coarse-grained and hybrid particle-field molecular dynamics, lipid membrane systems, nanoplastics interactions, free-energy calculations, polymer physics.
-
-*Add education, awards, grants and collaborations here.*
+Hybrid particle-field and coarse-grained molecular dynamics · multiscale modelling of polymers and soft matter · biomembranes and surfactants · nanoplastics · transport in glassy polymers · high-performance scientific computing.

@@ -4,6 +4,20 @@ title: "Teaching"
 
 ## Current courses
 
-- **Simulazione Molecolare di Materiali** (A.A. 2026/27), with Giuseppe Milano — hands-on labs with Fortran, Python and GROMACS.
+### AI e Data Science per la Progettazione Molecolare dei Materiali
 
-*Add other courses, schools and thesis opportunities here.*
+*Machine Learning for Materials Engineering* · Master's degree in Materials Engineering, University of Naples Federico II · 6 CFU (lectures + lab)
+
+The course introduces machine learning as a working tool for materials engineers, with a strong focus on the **molecular side**: molecular descriptors, properties from simulation, structure–property relationships (QSPR/QSAR), and molecules and crystals represented as **graphs**. It follows the progression of A. Géron's *Hands-On Machine Learning*, but each classic example is reworked as a real materials problem: predicting the glass transition temperature of a polymer, classifying molecules as membrane-permeant or not, recognizing phases from SEM micrographs.
+
+A common thread runs through the course: the same observable, seen from two sides. Hydration free energies (**FreeSolv**) and water/octanol partitioning (**Lipophilicity**) are discussed both as the output of free-energy simulation workflows and as targets for data-driven models, so that ML models are seen as cheap surrogates of expensive physical calculations.
+
+**Topics:** molecular descriptors and featurization (RDKit, matminer) · linear regression and QSPR · gradient descent and automatic differentiation · validation and regularization · decision trees, random forests and PCA · perceptron, MLP and backpropagation · deep learning on images with Keras/TensorFlow 2 · multi-class classification of crystal systems · graph neural networks.
+
+**Format:** lectures plus hands-on labs with Jupyter notebooks on real materials datasets; assessment by a lab project and a final exam.
+
+### Simulazione Molecolare di Materiali — laboratory
+
+A.A. 2026/27 · course held by Giuseppe Milano
+
+I teach the laboratory part of the course: hands-on sessions on molecular simulation with Fortran, Python and GROMACS.

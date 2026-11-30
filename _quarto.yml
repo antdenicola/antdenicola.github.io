@@ -10,8 +10,6 @@ website:
         text: Home
       - href: path.qmd
         text: Scientific Path
-      - href: occam.qmd
-        text: OCCAM
       - href: publications.qmd
         text: Publications
       - href: teaching.qmd
