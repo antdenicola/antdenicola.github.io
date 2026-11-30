@@ -29,29 +29,108 @@ I have contributed, and continue to contribute, to the development of [**OCCAM**
 
 ## Research themes
 
-::: {.card-grid}
-::: {.card}
+::: {.theme-grid}
+
+::: {.theme-card .t-methods}
 #### Hybrid particle-field methods
-hPF-MD theory and algorithms (constant pressure, electrostatics, parallelization) and their implementation in OCCAM.
+hPF-MD theory and algorithms (constant pressure, electrostatics, parallelization) and their implementation in OCCAM, from atomistic detail to mesoscale aggregates.
+
+![](images/research/hpf-carbon-black.jpg){fig-alt="Hierarchical hPF model of carbon black filler in polyethylene, from atomistic units to aggregates"}
+
+[Figure: S. Caputo *et al.*, *J. Chem. Theory Comput.* 17, 1755 (2021), CC BY 4.0]{.fig-credit}
+
+::: {.readings}
+**Selected papers**
+
+- [Hybrid particle-field MD simulations: parallelization and benchmarks](https://doi.org/10.1002/jcc.22883) · *J. Comput. Chem.* 2012
+- [A hybrid particle-field MD approach: a route toward efficient coarse-grained models for biomembranes](https://doi.org/10.1088/1478-3975/10/4/045007) · *Phys. Biol.* 2013
+- [Efficient hybrid particle-field coarse-grained model of polymer filler interactions](https://doi.org/10.1021/acs.jctc.0c01095) · *J. Chem. Theory Comput.* 2021
 :::
-::: {.card}
+:::
+
+::: {.theme-card .t-polymers}
 #### Polymer physics
 Well-relaxed all-atom models of polymer melts, melt memory and crystallization, grafting-to reactions, polymer brushes and nanocomposites.
+
+![](images/research/melt-memory.jpg){fig-alt="Strength of melt memory as a function of the solubility parameter, from simulations and experiments"}
+
+[Figure: A. De Nicola *et al.*, *J. Am. Chem. Soc.* 148, 36262 (2026), CC BY 4.0]{.fig-credit}
+
+::: {.readings}
+**Selected papers**
+
+- [Molecular structure and multi-body potential of mean force in silica-polystyrene nanocomposites](https://doi.org/10.1039/C8NR05135F) · *Nanoscale* 2018
+- [Self-assembly of carbon nanotubes in polymer melts](https://doi.org/10.1039/c6nr03304k) · *Nanoscale* 2016
+- [Generation of well-relaxed all-atom models of large molecular weight polymer melts](https://doi.org/10.1021/ct500492h) · *J. Chem. Theory Comput.* 2014
 :::
-::: {.card}
+:::
+
+::: {.theme-card .t-membranes}
 #### Biomembranes and surfactants
 Phospholipids, Lipid A and bacterial outer membranes, Triton X-100 and Pluronics, and how nanoparticles and drug carriers interact with membranes.
+
+![](images/research/lipid-a-vesicle.jpg){fig-alt="Atomistic and coarse-grained models of a Lipid A vesicle"}
+
+[Figure: D. E. S. Santos *et al.*, *J. Phys. Chem. B* 127, 6694 (2023), CC BY 4.0]{.fig-credit}
+
+::: {.readings}
+**Selected papers**
+
+- [Understanding the interaction of block copolymers with DMPC lipid bilayer](https://doi.org/10.1021/jp306565e) · *J. Phys. Chem. B* 2012
+- [Hybrid particle-field coarse-grained models for biological phospholipids](https://doi.org/10.1021/ct200132n) · *J. Chem. Theory Comput.* 2011
+- [Biomembrane solubilization mechanism by Triton X-100](https://doi.org/10.1039/C7CP03871B) · *Phys. Chem. Chem. Phys.* 2017
 :::
-::: {.card}
-#### Nanoplastics
-Molecular models of semi-crystalline polyethylene nanoplastics and their interaction with biological environments.
 :::
-::: {.card}
+
+::: {.theme-card .t-nano}
+#### Nanoplastics and nanoparticles
+Molecular models of semi-crystalline polyethylene nanoplastics and of nanoparticles at biological interfaces.
+
+![](images/research/nanoplastic-pe.png){fig-alt="Formation and agglomeration of polyethylene nanoplastics and the corresponding molecular models"}
+
+[Figure: E. Venezia *et al.*, *Macromolecules* 58, 3119 (2025), CC BY 4.0]{.fig-credit}
+
+::: {.readings}
+**Selected papers**
+
+- [Nanoparticles at biomimetic interfaces: charged gold nanoparticles](https://doi.org/10.1021/acs.jpclett.8b03399) · *J. Phys. Chem. Lett.* 2019
+- [Spontaneous insertion of carbon nanotube bundles inside biomembranes](https://doi.org/10.1016/j.cplett.2014.01.057) · *Chem. Phys. Lett.* 2014
+- [Molecular models of nanoplastics from semi-crystalline polyethylene](https://doi.org/10.1021/acs.macromol.4c03240) · *Macromolecules* 2025
+:::
+:::
+
+::: {.theme-card .t-transport}
 #### Transport in polymers
 Sorption and diffusion of water, CO₂ and methanol in glassy polymers such as poly(ether imide), combining simulations with experiments.
+
+![](images/research/pei-water.jpg){fig-alt="Hydrogen-bonded water molecules in the first and second shell of poly(ether imide) carbonyl groups"}
+
+[Figure: A. Correa *et al.*, *Int. J. Mol. Sci.* 22, 2908 (2021), CC BY 4.0]{.fig-credit}
+
+::: {.readings}
+**Selected papers**
+
+- [Local structure and dynamics of water absorbed in poly(ether imide)](https://doi.org/10.1021/acs.jpcb.7b00992) · *J. Phys. Chem. B* 2017
+- [Weak interactions between poly(ether imide) and carbon dioxide](https://doi.org/10.1021/acs.macromol.2c01382) · *Macromolecules* 2022
+- [A molecular interpretation of the diffusive mass transport of water within a glassy polyetherimide](https://doi.org/10.3390/ijms22062908) · *Int. J. Mol. Sci.* 2021
 :::
-::: {.card}
+:::
+
+::: {.theme-card .t-organic}
 #### Organic and functional materials
 Molecular semiconductors, liquid crystals, mesoporous organosilica and triacylglycerol systems.
+
+![](images/research/bpympm-order.jpg){fig-alt="Side views of B4 and B2 BPyMPM molecular semiconductors: ordered layers versus disordered packing"}
+
+[Figure: A. De Nicola *et al.*, *Adv. Theory Simul.* 4, 2000302 (2021)]{.fig-credit}
+
+::: {.readings}
+**Selected papers**
+
+- [Coarse-grained modelling of triglyceride crystallisation](https://doi.org/10.1088/0022-3727/48/49/494004) · *J. Phys. D* 2015
+- [Collective dynamics of molecular rotors in periodic mesoporous organosilica](https://doi.org/10.1039/D1CP05013C) · *Phys. Chem. Chem. Phys.* 2022
+- [On the clustering of triacylglycerols in the molten state](https://doi.org/10.1063/5.0194144) · *Phys. Fluids* 2024
 :::
+:::
+
 :::
