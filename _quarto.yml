@@ -31,4 +31,4 @@ format:
     css: styles.css
     toc: true
     toc-title: "On this page"
-    include-in-header: plausible.html
+    include-in-header: analytics.html
